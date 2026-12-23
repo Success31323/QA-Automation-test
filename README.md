@@ -50,3 +50,5 @@ python .\signnup_automation_script.py
 
 ~~~
 
+## For OTP
+Used the value we get from mail to enter n the terminal from where the value is directly ind=serted onto the website for further automated tasks.
